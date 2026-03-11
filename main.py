@@ -107,13 +107,6 @@ async def home():
             <button onclick="getQuote()">✨ Get Quote</button>
             <div id="result" style="margin-top:20px;"></div>
         </div>
-        <div class="card endpoints">
-            <b>API Endpoints:</b><br><br>
-            <code>GET /quote</code> — Random category quote<br>
-            <code>GET /quote?category=ai</code> — Category-specific quote<br>
-            <code>GET /quote?category=coding&context=debugging</code> — Contextual quote<br>
-            <code>GET /docs</code> — Interactive Swagger UI
-        </div>
         <script>
             async function getQuote() {
                 const cat = document.getElementById('category').value;
